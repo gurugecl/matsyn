@@ -1,5 +1,5 @@
 neo4j==5.25.0
-langchain==0.3.7
+langchain==0.3.30
 langchain-openai==0.2.8
 langchain-community==0.3.7
 openai==1.54.4
